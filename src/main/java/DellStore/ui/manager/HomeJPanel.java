@@ -37,7 +37,7 @@ public class HomeJPanel extends javax.swing.JPanel {
         jPanel1.setPreferredSize(new java.awt.Dimension(900, 600));
         jPanel1.setLayout(new java.awt.GridBagLayout());
 
-        jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/ICON/Ảnh chụp Màn hình 2022-08-12 lúc 11.22.32 (1) (1).png"))); // NOI18N
+        jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/ICON/home.png"))); // NOI18N
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 0;
         gridBagConstraints.gridy = 2;
